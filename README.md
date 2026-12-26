@@ -6,6 +6,10 @@ How well can a neural network approximate a function? Can gradient descent find 
 
 [The three errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@three) in Unit 1 give a way to keep these questions separate. They come up again in [approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn), [optimization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn) and [generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn).
 
+[![Course map with the 14 core units grouped under foundations, approximation, optimization and generalization](docs/screenshots/course-map.jpg)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#map)
+
+*Open the course map above, or jump to the [gradient descent demo](#try-one-unit) and the [classifier timeline](#generations) below.*
+
 This is an independent study guide for AMATH 446/646, *Introduction to the Mathematics of Deep Learning*, at the University of Waterloo. In Winter 2025 and Winter 2026, Waterloo offered the topic as [AMATH 495/900](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course).
 
 Units 1 to 14 follow the department's [published outline](https://uwaterloo.ca/applied-mathematics/current-undergraduates/undergraduate-course-list). The five [Preliminaries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) cover the probability and machine learning the outline takes for granted. The last twenty units go beyond it, from [networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) to [neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn). The notes, figures and problems are the guide's own.
@@ -19,6 +23,10 @@ For example, how big a step can gradient descent take before it starts to diverg
 3. **[Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-prove)**. Try the $O(1/k)$ rate for a smooth convex function. Write the inequality for one step and see which terms cancel when you sum. Then compare your proof with the worked solution.
 4. **[Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-quiz)**. Check the step size on a one-dimensional quadratic. Each answer comes with an explanation.
 5. **[Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-sources)**. Read [Garrigos and Gower](https://arxiv.org/abs/2301.11235) for the convergence proofs. For linear convergence without strong convexity, go back to the [Polyak-Łojasiewicz inequality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@pl).
+
+[![Gradient descent zigzags toward the minimum of a quadratic. At a condition number of 10 and a step size of 1.8/L, the loss falls by a factor of one million in 33 steps.](docs/screenshots/gradient-descent.jpg)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-play)
+
+*[Try the same example](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-play) with $\kappa = 10$ and $\eta L = 1.8$. Why does the path zigzag even though the loss decreases at every step?*
 
 ## Cheat sheet and reference pages
 
@@ -361,6 +369,10 @@ regularizers and scaling rules), **generalization theory** (VC dimension to doub
 **approximation theory** (Weierstrass to tame and algorithmic approximation) and **reinforcement learning** (value
 iteration to RLHF and DPO). In all: 43 generations, 119 methods and 124 arrows. Each method has its year, authors and
 source, and 96 of them name the units of this guide that teach them.
+
+[![Six generations of classifiers with the path from the perceptron through residual networks to the vision transformer and CLIP highlighted](docs/screenshots/classifier-generations.jpg)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@classifiers-vit)
+
+*In the [classifier map](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@classifiers-vit), select the vision transformer to see what it kept from residual networks and what CLIP borrowed from it.*
 
 Each lineage has:
 
