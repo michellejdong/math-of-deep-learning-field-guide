@@ -1,6 +1,6 @@
 # Mathematics of deep learning field guide
 
-**[Open the AMATH deep learning course tutorial](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/)** · [Key Chapters/Highlights](#key-chaptershighlights) · [Cheat sheet (PDF)](cheatsheet.pdf) · [Lecture notes and papers](#lecture-notes-and-papers) · [Mathematical reference](#mathematical-reference) · [All 39 units](#units-and-the-course-outline) · [Download the guide](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip)
+**[Open the AMATH deep learning course tutorial](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/)** · [Key Chapters/Highlights](#key-chaptershighlights) · [Cheat sheet (PDF)](cheatsheet.pdf) · [Lecture notes and papers](#lecture-notes-and-papers) · [Mathematical reference](#mathematical-reference) · [All 39 units](#units-and-the-course-outline) · [Pages](#pages) · [Download the guide](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip)
 
 How well can a neural network approximate a function? Can gradient descent find the weights? If the network fits the training data, what can we say about its error on new data?
 
@@ -153,27 +153,27 @@ Open [the local guide](http://127.0.0.1:8000/) and press Ctrl+C in the terminal 
 
 | | |
 |---|---|
-| Units | 39, in ten parts (the Preliminaries and Parts I to IX), each with five stages: Learn, Play, Prove, Quiz, Sources |
+| [Units](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#map) | 39, in ten parts (the Preliminaries and Parts I to IX), each with five stages: Learn, Play, Prove, Quiz, Sources |
 | Notes | 191 sections with 220 numbered definitions, theorems, propositions, lemmas, settings, examples and remarks, and 127 proofs or proof ideas |
 | Why it matters | a line under every definition and theorem in the notes, every glossary term and every formula: the question it answers, or what goes wrong without it |
 | Labeled equations | braces under the parts of the displayed equations, each with a few words on what that part is or does |
-| Figures | 40 figures you operate, with 119 missions that are ticked off when you find the phenomenon |
+| [Figures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#figures) | 40 figures you operate, with 119 missions that are ticked off when you find the phenomenon |
 | Clips | 60 short animated clips: 52 in the units' notes (every unit has at least one) and one per lineage on the Generations page, each with captions you can read along and a transcript that jumps to its moment |
 | Key ideas | the key idea of each of the 191 sections, highlighted under its title and listed in the unit's outline, with a "Key ideas only" view to skim a unit |
 | Study pet | Relu, a small neuron whose smile is a ReLU: review cards for key ideas and terms on a spaced schedule, a notebook for questions, next steps, progress and the term's dates with your own deadlines |
-| Focus room | a timer with breaks, lofi beats and ambient sounds made live in the browser, a focus mode without menus, and reading comfort settings |
+| [Focus room](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#focus) | a timer with breaks, lofi beats and ambient sounds made live in the browser, a focus mode without menus, and reading comfort settings |
 | Diagrams in the notes | 145 interactive diagrams and graphs, next to the definitions, theorems and equations they illustrate; each says what it plots, with the formula and current values, and has a live readout of the numbers |
 | Reading the plots | every plot has a title, and every figure a "How to read this plot" box: the axes in words, what each curve and color stands for, and what the plot shows |
 | Videos | 97 videos at the end of the units' notes, chosen because they show the ideas visually |
-| Tables | 38 comparison and connection tables, each in its unit and all on the Tables page, including a live table of generalization bounds for a network you set up |
-| Concept web | 282 definitions, results, methods and ideas, and 467 links that say how one leads to another, as a graph you can explore |
+| [Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables) | 38 comparison and connection tables, each in its unit and all on the Tables page, including a live table of generalization bounds for a network you set up |
+| [Concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web) | 282 definitions, results, methods and ideas, and 467 links that say how one leads to another, as a graph you can explore |
 | At the frontier | at the end of every unit's notes, two or three short notes on how its ideas are used in current research, and three for each lineage of the Generations page: 105 notes, each naming its paper, 93 papers in all |
-| Generations | 8 lineages, from classifiers and optimizers to network architectures and generative models, with 119 methods and 124 arrows: a map of each by generation and branch, what every step kept, changed, gained and cost, and a side-by-side comparison of any two methods |
-| Cheat sheet | the outline on two printed pages, and the Preliminaries and Parts V to IX on one more page each, also available as a [PDF](cheatsheet.pdf) |
+| [Generations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations) | 8 lineages, from classifiers and optimizers to network architectures and generative models, with 119 methods and 124 arrows: a map of each by generation and branch, what every step kept, changed, gained and cost, and a side-by-side comparison of any two methods |
+| [Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet) | the outline on two printed pages, and the Preliminaries and Parts V to IX on one more page each, also available as a [PDF](cheatsheet.pdf) |
 | Problems | 71 longer problems with worked solutions |
 | Quiz | 173 multiple-choice questions that check themselves and explain the answer |
-| Library | 403 checked links: 285 books, notes, surveys, papers, courses and one code repository, and 118 videos |
-| Reference | a glossary of 263 terms, each with its symbol and defining equation where it has one, clickable wherever the terms appear; and a formula sheet of 147 statements with their conditions |
+| [Library](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#library) | 403 checked links: 285 books, notes, surveys, papers, courses and one code repository, and 118 videos |
+| Reference | a [glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary) of 263 terms, each with its symbol and defining equation where it has one, clickable wherever the terms appear; and a [formula sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#sheet) of 147 statements with their conditions |
 
 Reading and working through everything is about 50 hours: 14 for the outline's units, 6 for the Preliminaries, 5 each
 for Parts V, VI and VII, 4 for Part VIII, 7 for Part IX, 2 for the Generations page and 1 for the notes at the frontier.
@@ -224,7 +224,7 @@ Each unit title opens that chapter’s **Learn** page in the tutorial on my webs
 | | [33. Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn) | not in the outline |
 | | [34. Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn) | not in the outline |
 
-### Part V: beyond the outline
+### [Part V: beyond the outline](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@beyond)
 
 The department's outline lists the topics of Parts I to IV. Part V adds four units it does not list, as a projection
 of what such a course may also touch, chosen from the instructor's research. Jun Liu holds a Canada Research Chair in
@@ -248,7 +248,7 @@ Each has the same five stages as the other units, with 4 or 5 diagrams in the no
 missions, problems, a quiz, sources and videos. On the map, Part V sits under the other four; the Course page says why
 these topics were chosen and where they could fit in a term.
 
-### Part VI: further topics
+### [Part VI: further topics](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@further)
 
 Part VI adds four more units that are not tied to the instructor's research: topics that most courses and recent
 textbooks on the theory of deep learning now cover, each answering a question that Parts I to IV leave open. Like
@@ -272,7 +272,7 @@ linearization, the interpolants of gradient descent and of a diagonal network, s
 layers, and 2,000 particles sampled by running a diffusion backward. The Course page says why these topics were
 chosen and where they fit.
 
-### Preliminaries
+### [Preliminaries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@prelim)
 
 Five units come before Part I, on the machine learning that the outline takes for granted. They skip linear algebra
 and calculus.
@@ -288,7 +288,7 @@ and calculus.
 - **[P5. Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn)** · principal components, k-means, Gaussian mixtures and the EM algorithm, and
   autoencoders.
 
-### Part VII: advanced topics
+### [Part VII: advanced topics](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@advanced)
 
 Part VII goes further than Parts V and VI while staying general:
 
@@ -303,7 +303,7 @@ Part VII goes further than Parts V and VI while staying general:
 - **[26. Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn)** · power laws in size, data and compute, compute-optimal allocation, where power laws come
   from, and how to fit and extrapolate them.
 
-### Part VIII: algorithmic approximation
+### [Part VIII: algorithmic approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@algorithmic)
 
 Part VIII follows a newer line of work, by Kratsios and co-authors and in the o-minimal literature, that measures
 what a network costs by algorithmic complexity instead of smoothness.
@@ -323,7 +323,7 @@ Each Part VII and VIII unit has the same five stages, with diagrams in the notes
 missions, problems, a quiz, sources and videos. The Course page says why these topics were chosen and where they fit
 in a term.
 
-### Part IX: neural network families
+### [Part IX: neural network families](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@families)
 
 Unit 15 gives each architecture one section. Part IX gives each family a unit of its own, with the theory behind
 what it is good and bad at:
@@ -350,32 +350,128 @@ Each has the same five stages, with two or three diagrams in the notes, a figure
 problems, a quiz, sources and videos. The figures are computed in the page: a filter you design tap by tap, a fixed
 and a selective state space model recalling a marked token, gradient descent run by a stack of linear attention
 layers, propagation on a graph from too little smoothing to too much, and a Fourier layer trained on one grid and
-tested on another. On the Course page, the pacing note says after which earlier units each one reads best.
+tested on another. The [pacing note for Part IX](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@families) suggests which units to read first.
 
 ### Pages
 
-- **[Map](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#map)**: the route through the outline's units, with progress rings, and the table of contents of all ten parts.
-- **[Concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web)**: the definitions, results, methods and ideas of the course as a graph (see below).
-- **[Generations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations)**: how the main methods grew, one generation after another, in eight lineages (see below).
-- **[Figures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#figures)**: all forty figures in one list.
-- **[Review](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#review)**: five questions drawn at random from the whole guide or from one part.
-- **[Library](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#library)**: every source, filtered by kind, by unit or by a search.
-- **[Glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary)**: every defined term with its symbol, its defining equation and the section that defines it.
-- **[Formulas](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#sheet)**: the main statements, with their conditions and why each matters.
-- **[Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet)**: the course on eight printed pages (see below).
-- **[Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables)**: 38 tables that compare results side by side or show how ideas connect, with filters and a search.
-- **[Course](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course)**: what the university publishes about the course, with the offerings, their meeting times and rooms,
-  links to the official pages, and why the Preliminaries and Parts V to IX cover what they do.
-- **[Progress](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#progress)** (the level badge in the top bar): points, level, badges, a table by unit, and a button to start over.
+| Page | What you can do |
+|---|---|
+| **[Map](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#map)** | Follow the course outline or jump to any of the 39 units. |
+| **[Concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web)** | Explore how definitions and results connect. Start with [the three errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web@excess) or [the descent lemma](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web@descent-lemma). |
+| **[Generations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations)** | Trace a method through its predecessors. Try [Adam](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@optimizers-adam) or [the vision transformer](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@classifiers-vit). |
+| **[Figures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#figures)** | Choose from 40 interactive figures or try [gradient descent on a quadratic](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-play). |
+| **[Review](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#review)** | Answer five random questions from the entire guide or one part. |
+| **[Library](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#library)** | Search the readings and videos by topic, source type, or unit. |
+| **[Glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary)** | Look up a term, its symbol, and the section where it is defined. |
+| **[Formulas](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#sheet)** | Check a formula, the conditions it needs, and why it matters. |
+| **[Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet)** | Review the main results, [proof techniques](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@proofs), and [common mistakes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@pitfalls). |
+| **[Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables)** | Compare results side by side or [test six bounds on the same network](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@bounds-live). |
+| **[Course](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course)** | Find the Waterloo course description, schedule, and links to the official listings. |
+| **[Progress](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#progress)** | Check your level, points, badges, and progress in each unit. |
+| **[Focus room](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#focus)** | Set a study timer, schedule breaks, and adjust the reading settings. |
 
-The search box in the top bar finds units, sections, glossary terms, tables, sources and the methods of the
-Generations page.
+<details>
+<summary>Open a specific activity, video list, or research section for any of the 39 units</summary>
+
+Click a unit title to open its notes. **Play** opens the interactive figures, **Prove** the problems and worked solutions, **Quiz** the questions, and **Sources** the readings. **Watch** goes straight to the videos. **Research** goes to *At the frontier*.
+
+| Unit | Activities and resources |
+|---|---|
+| [P1. Probability for learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn@frontier) |
+| [P2. Linear models and maximum likelihood](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn@frontier) |
+| [P3. Bias, variance and model selection](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn@frontier) |
+| [P4. Classical methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn@frontier) |
+| [P5. Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn@frontier) |
+| [1. The learning problem](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@frontier) |
+| [2. Neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn@frontier) |
+| [3. Universal approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn@frontier) |
+| [4. Rates of approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn@frontier) |
+| [5. Benefits of depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn@frontier) |
+| [6. The curse of dimensionality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn@frontier) |
+| [7. Gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@frontier) |
+| [8. Acceleration](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn@frontier) |
+| [9. Stochastic gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn@frontier) |
+| [10. Saddle points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn@frontier) |
+| [11. Uniform convergence and VC-dimension](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn@frontier) |
+| [12. Rademacher complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn@frontier) |
+| [13. PAC-Bayes bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn@frontier) |
+| [14. Rethinking generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn@frontier) |
+| [15. Architectures and their symmetries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn@frontier) |
+| [16. Networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn@frontier) |
+| [17. Reinforcement learning and optimal control](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn@frontier) |
+| [18. Robustness and verification](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn@frontier) |
+| [19. Infinite width and the neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn@frontier) |
+| [20. The implicit bias of gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn@frontier) |
+| [21. Initialization and normalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn@frontier) |
+| [22. Generative models and diffusion](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn@frontier) |
+| [23. Mean-field networks and feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn@frontier) |
+| [24. Random matrices, PCA in high dimensions and benign overfitting](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn@frontier) |
+| [25. Adaptive optimizers and schedules](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn@frontier) |
+| [26. Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn@frontier) |
+| [27. Definable networks and o-minimality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn@frontier) |
+| [28. Circuits and algorithms as networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn@frontier) |
+| [29. Regularity, adaptivity and complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn@frontier) |
+| [30. Convolutional networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn@frontier) |
+| [31. Recurrent networks and state space models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn@frontier) |
+| [32. Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn@frontier) |
+| [33. Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn@frontier) |
+| [34. Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn) | [Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-play) · [Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-prove) · [Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-quiz) · [Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-sources) · [Watch](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn@videos) · [Research](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn@frontier) |
+
+</details>
+
+<details>
+<summary>Jump to any of the 46 topics on the interactive cheat sheet</summary>
+
+| Part | Cheat sheet topics |
+|---|---|
+| Across the course | [Which tool, when](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@which) · [Numbers to know](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@numbers) · [Common mistakes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@pitfalls) · [Proof techniques](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@proofs) |
+| Preliminaries | [Probability](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@prob) · [Linear models and likelihood](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@linmod) · [Bias, variance and model choice](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@bvsel) · [Classical methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@classic) · [Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@unsup) |
+| I. Foundations | [Risk and the three errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@risk) · [Hoeffding’s inequality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@hoeffding) · [Networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@nets) · [Backpropagation and symmetries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@backprop) |
+| II. Approximation | [Density](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@density) · [Rates](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@rates) · [Depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@depth) · [Dimension and Barron](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@curse) |
+| III. Optimization | [Conditions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@conditions) · [Gradient descent with η = 1/L](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@gd) · [Acceleration](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@accel) · [Stochastic gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@sgd) · [Saddle points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@saddles) |
+| IV. Generalization | [Finite classes and VC-dimension](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@vc) · [Rademacher complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@rademacher) · [PAC-Bayes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@pacbayes) · [Rethinking generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@rethinking) |
+| V. Beyond the outline | [Architectures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@arch) · [Dynamics and certificates](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@dyn) · [Reinforcement learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@rl) · [Verification](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@verify) |
+| VI. Further topics | [Wide networks and kernels](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@wide) · [Implicit bias](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@bias) · [Initialization and normalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@initnorm) · [Generative models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@gen) |
+| VII. Advanced topics | [Mean-field networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@meanf) · [Random matrices](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@rmtx) · [Adaptive optimizers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@adapt) · [Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@scal) |
+| VIII. Algorithmic approximation | [Definable networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@tame) · [Circuits as networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@circ) · [Regularity and complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@regul) |
+| IX. Neural network families | [Convolutional networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@cnnx) · [Recurrences and state spaces](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@seqx) · [Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@trfx) · [Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@gnnx) · [Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@opx) |
+
+</details>
+
+<details>
+<summary>Open any of the 38 comparison tables</summary>
+
+| Part | Comparison tables |
+|---|---|
+| Across the course | [The four parts at a glance](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@parts) · [Assumptions and where they are used](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@assumptions) · [Pairs that are easy to confuse](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@confusable) · [Rates and the cost of one more digit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@rates) |
+| Preliminaries | [Classical methods and networks side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@classical) |
+| I. Foundations | [Risks and errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@risks) · [Loss functions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@losses) · [The inequalities behind the bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@concentration) |
+| II. Approximation | [Activation functions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@activations) · [Approximation results side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@approx-results) · [What an assumption on the target buys](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@approx-ladder) · [One hidden layer against many](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@depth-width) |
+| III. Optimization | [Conditions on the loss and what they give](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@conditions) · [First-order methods side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@methods) · [Stochastic gradient descent in its settings](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@sgd-variants) · [Kinds of stationary points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@stationary) · [Guarantees for escaping saddles](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@saddle-escape) · [When are local minima good enough?](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@landscape) |
+| IV. Generalization | [How the complexity measures lead to one another](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@complexity-links) · [Choices of prior and posterior](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@pacbayes-cases) · [Measures of complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@complexity) · [Generalization bounds for neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@nn-bounds) · [Bounds side by side for one network (interactive)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@bounds-live) · [Below, at and above the interpolation threshold](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@regimes) |
+| V. Beyond the outline | [Architectures and the structure they build in](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@architectures) · [Ways to check a network on a whole region](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@verifiers) |
+| VI. Further topics | [What decides the answer when many parameters fit the data](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@bias) · [Five ways to learn a distribution](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@generative) |
+| VII. Advanced topics | [Three ways to make a network wide](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@widenets) · [Optimizers side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@optimizers) |
+| VIII. Algorithmic approximation | [Definable activations and their Pfaffian formats](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@definable) · [What gates and algorithms cost as ReLU networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@compile) · [What accuracy ε costs, from rough to analytic targets](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@rate-regimes) |
+| IX. Neural network families | [What each convolutional operation keeps](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@cnn-layers) · [Sequence models by cost and memory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@sequence-models) · [What each part of a transformer does](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@transformer-parts) · [Three limits of message passing](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@gnn-limits) · [Ways to learn the solutions of PDEs](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@operator-learners) |
+
+</details>
+
+**Course notes on the additional parts**
+
+[Preliminaries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@prelim) · [Part V](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@beyond) · [Part VI](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@further) · [Part VII](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@advanced) · [Part VIII](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@algorithmic) · [Part IX](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course@families)
+
+**Generations by topic**
+
+[Classifiers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@classifiers) · [Optimizers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@optimizers) · [Network architectures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@networks) · [Generative models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@generative) · [Training ingredients](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@ingredients) · [Generalization theory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@generalization) · [Approximation theory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@approximation) · [Reinforcement learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@rl)
+
+The search box in the top bar finds units, sections, glossary terms, tables, sources, and methods on the Generations page.
 
 ### Why it matters
 
 Every definition and theorem in the notes ends with a line headed **Why it matters**: the question it answers, the
 problem it solves, or what would go wrong without it. The same lines appear under each glossary term, on each card
-of a clickable term, and under each statement of the formula sheet. Each one links to the concept in the concept web.
+of a clickable term, and under each statement of the formula sheet. Each one links to a node in the [concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web), such as [the descent lemma](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web@descent-lemma).
 
 ### Labeled equations
 
@@ -387,7 +483,7 @@ answer away. Abbreviations are spelled out where they first appear and in the gl
 *probably approximately correct*: with probability at least 1 − δ over the sample, the risk is within ε of what the
 bound says (Valiant, 1984).
 
-### Concept web
+### [Concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web)
 
 The Concept web page draws the course as a graph: 282 definitions, results, methods and ideas, joined by 467 links
 that say how one leads to another: builds on, implies, bounds, is compared with, is a case of, leads to. Concepts of
@@ -397,14 +493,14 @@ what it says, why it matters, the section that teaches it, its glossary terms an
 grouped by kind, each of which jumps to the next concept. The arrow keys move to the nearest concept in that
 direction. Filters by part and kind and a search narrow the picture, and a list view shows the same content as text.
 
-### Generations
+### [Generations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations)
 
-The Generations page follows eight lineages through their generations: **classifiers** (Fisher's discriminant to
-tabular foundation models), **optimizers** (Newton and Cauchy to Shampoo, Sophia and Muon), **network architectures**
-(the threshold neuron to state-space models and neural operators), **generative models** (Boltzmann machines to
-consistency models and flow matching), **training ingredients** (activations, initializations, normalizations,
-regularizers and scaling rules), **generalization theory** (VC dimension to double descent and scaling laws),
-**approximation theory** (Weierstrass to tame and algorithmic approximation) and **reinforcement learning** (value
+The Generations page follows eight lineages through their generations: **[classifiers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@classifiers)** (Fisher's discriminant to
+tabular foundation models), **[optimizers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@optimizers)** (Newton and Cauchy to Shampoo, Sophia and Muon), **[network architectures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@networks)**
+(the threshold neuron to state-space models and neural operators), **[generative models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@generative)** (Boltzmann machines to
+consistency models and flow matching), **[training ingredients](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@ingredients)** (activations, initializations, normalizations,
+regularizers and scaling rules), **[generalization theory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@generalization)** (VC dimension to double descent and scaling laws),
+**[approximation theory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@approximation)** (Weierstrass to tame and algorithmic approximation) and **[reinforcement learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@rl)** (value
 iteration to RLHF and DPO). In all: 43 generations, 119 methods and 124 arrows. Each method has its year, authors and
 source, and 96 of them name the units of this guide that teach them.
 
@@ -436,7 +532,7 @@ Each lineage has:
 - **a table** of all methods with their traits and what each builds on; selecting a name shows the method on the map.
 
 A unit whose methods appear on the page ends its notes with a box that lists them, each with a link that opens the map
-at that method. `#generations@optimizers-adam` opens a lineage at a method. On a narrow screen the map scrolls sideways,
+at that method. [Adam on the optimizer map](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations@optimizers-adam) is one example. On a narrow screen the map scrolls sideways,
 and a method chosen from the panel, the cards or the table is brought into view.
 
 ### Clips
@@ -460,27 +556,25 @@ every page more strongly, and turns them into review cards.
 ### At the frontier
 
 Every unit ends its notes with **At the frontier**: two or three short notes on how the unit's ideas are used in
-research now, each naming its paper. A few examples: exchangeability, from P1, behind conformal guarantees for
-generated text; the three errors of Unit 1 in the scaling laws that size language models, and test-time compute;
-momentum orthogonalized in Muon (Unit 8); PAC-Bayes compression bounds that are non-vacuous for language models
-(Unit 13); policy gradients with a group baseline in the training of reasoning models (Unit 17); verifiers that won
-every international verification competition since 2021 (Unit 18); diffusion models for proteins, weather and text
-(Unit 22); Shampoo and SOAP (Unit 25); graph networks and neural operators that forecast the weather (Units 33
-and 34). The outline at the top of the unit links to the box, `#u-gd@frontier` opens a unit's notes at it, and the
-unit's Sources stage lists the same papers under **At the frontier**. On the Generations page each lineage gets
+research now, each naming its paper. A few examples: exchangeability, from [P1](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn@frontier), behind conformal guarantees for
+generated text; the three errors of Unit [1](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@frontier) in the scaling laws that size language models, and test-time compute;
+momentum orthogonalized in Muon (Unit [8](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn@frontier)); PAC-Bayes compression bounds that are non-vacuous for language models
+(Unit [13](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn@frontier)); policy gradients with a group baseline in the training of reasoning models (Unit [17](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn@frontier)); verifiers that won
+every international verification competition since 2021 (Unit [18](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn@frontier)); diffusion models for proteins, weather and text
+(Unit [22](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn@frontier)); Shampoo and SOAP (Unit [25](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn@frontier)); graph networks and neural operators that forecast the weather (Units [33](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn@frontier) and [34](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn@frontier)). For example, compare [the research notes on gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@frontier) with the papers listed under *At the frontier* in [Unit 7’s sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-sources). On the Generations page each lineage gets
 **Where it is heading** after its cards. In the Library, **At the frontier** shows only these papers, each tagged,
 and the search finds the notes by their words.
 
-### Cheat sheet
+### [Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet)
 
-The Cheat sheet page condenses the course into 46 blocks: definitions, theorems and rates in the notation of the
-notes, which tool to use when, numbers to know, common mistakes and proof techniques, each block with links to the
+The [Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet) page condenses the course into 46 blocks: definitions, theorems and rates in the notation of the
+notes, [which tool to use when](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@which), [numbers to know](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@numbers), [common mistakes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@pitfalls) and [proof techniques](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet@proofs), each block with links to the
 sections it comes from. **Print or save as PDF** prints the fourteen units of the outline on the two sides of one
 letter or A4 sheet, and the Preliminaries and Parts V to IX on one more page each, in light colors whatever the theme. The [PDF](cheatsheet.pdf) is ready to print.
 
 ### Videos
 
-Each unit's notes end with **Watch**: one to four videos that show its ideas visually, 97 in all. Among them are
+Each unit ends with one to four videos, 97 in all. For example, open [Watch in Unit 2](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn@videos) for backpropagation or [Watch in Unit 32](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn@videos) for attention. Among them are
 3Blue1Brown's chapters on neural networks, gradient descent, backpropagation, convolution and attention, and its
 guest video on diffusion models; StatQuest, Welch Labs, Visually Explained, Mutual Information, deeplizard, Arxiv
 Insights, Andrej Karpathy and Steve Brunton; and lectures and talks from Caltech, COLT, the Simons Institute, the
@@ -515,7 +609,7 @@ contraction across a spectrum, Maurey's sampling in any dimension, the basins of
 double-descent curve of minimum-norm least squares. Diagrams labeled schematic show the shape of a statement with its
 constants set to 1, not data.
 
-### What each figure plots, and what you can change
+### [What each figure plots, and what you can change](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#figures)
 
 Every chart and picture has a title above it that says what it plots; a figure with two plots numbers them Plot 1
 and Plot 2. Under every figure, a box headed **How to read this plot** gives, in words:
@@ -545,33 +639,28 @@ the constant L used in the descent lemma (set it below the true constant and the
 bound), the curvature c in the Nesterov ODE, the prior's spread s_P in the change-of-measure figure, and the
 fraction p of randomized labels in the random-label experiment.
 
-### Tables
+### [Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables)
 
 38 tables put the results of the course side by side or show how its ideas lead to one another. Each one sits in the
-unit where its topic is taught (numbered Table 7.1 and so on), and all of them are on the **Tables** page, where
+unit where its topic is taught (numbered Table 7.1 and so on), and all of them are on the **[Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables)** page, where
 they can be filtered by kind (side by side, connections, live), by part and by a search. Among them:
 
-- across the course: the four parts at a glance, the assumptions and where they are used, and pairs that are easy
-  to confuse;
-- Part I: risks and errors, loss functions, the inequalities behind the bounds;
-- Part II: activation functions, approximation results side by side (setting, targets, error, size for accuracy ε),
-  what an assumption on the target buys, one hidden layer against many;
-- Part III: conditions on the loss and what they give, rates and what one more digit costs, first-order methods,
-  SGD in its settings, kinds of stationary points, escaping saddles, landscapes;
-- Part IV: how the complexity measures lead to one another, choices of prior and posterior, measures of
-  complexity, generalization bounds for neural networks, and the regimes around the interpolation threshold;
-- Part V: architectures and the structure they build in, and the ways to check a network on a whole region, from
+- across the course: [the four parts at a glance](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@parts), [the assumptions and where they are used](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@assumptions), and [pairs that are easy to confuse](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@confusable);
+- Part I: [risks and errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@risks), [loss functions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@losses), [the inequalities behind the bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@concentration);
+- Part II: [activation functions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@activations), [approximation results side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@approx-results) (setting, targets, error, size for accuracy ε),
+  [what an assumption on the target buys](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@approx-ladder), [one hidden layer against many](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@depth-width);
+- Part III: [conditions on the loss and what they give](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@conditions), [rates and what one more digit costs](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@rates), [first-order methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@methods),
+  [SGD in its settings](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@sgd-variants), [kinds of stationary points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@stationary), [escaping saddles](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@saddle-escape), [landscapes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@landscape);
+- Part IV: [how the complexity measures lead to one another](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@complexity-links), [choices of prior and posterior](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@pacbayes-cases), [measures of complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@complexity), [generalization bounds for neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@nn-bounds), and [the regimes around the interpolation threshold](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@regimes);
+- Part V: [architectures and the structure they build in](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@architectures), and [the ways to check a network on a whole region](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@verifiers), from
   attacks to complete verifiers;
-- Part VI: what decides the answer when many parameters fit the data, and five ways to learn a distribution;
-- the Preliminaries: the classical methods side by side;
-- Part VII: wide networks in their three regimes, and the optimizers with their updates, state and failure modes;
-- Part VIII: the activations with the o-minimal structure each is definable in and its Pfaffian format, what gates
-  and algorithms cost as ReLU networks, and what accuracy costs from continuous to analytic targets;
-- Part IX: what each convolutional operation keeps (symmetry, receptive field, frequencies), sequence models by cost
-  and memory, what each part of a transformer does, three limits of message passing with their remedies, and ways
-  to learn the solutions of PDEs.
+- Part VI: [what decides the answer when many parameters fit the data](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@bias), and [five ways to learn a distribution](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@generative);
+- the Preliminaries: [the classical methods side by side](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@classical);
+- Part VII: [wide networks in their three regimes](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@widenets), and [the optimizers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@optimizers) with their updates, state and failure modes;
+- Part VIII: [the activations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@definable) with the o-minimal structure each is definable in and its Pfaffian format, [what gates and algorithms cost as ReLU networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@compile), and [what accuracy costs from continuous to analytic targets](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@rate-regimes);
+- Part IX: [what each convolutional operation keeps](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@cnn-layers) (symmetry, receptive field, frequencies), [sequence models by cost and memory](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@sequence-models), [what each part of a transformer does](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@transformer-parts), [three limits of message passing](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@gnn-limits) with their remedies, and [ways to learn the solutions of PDEs](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@operator-learners).
 
-One table is live: **Bounds side by side for one network** (Unit 14, section 14.5). Set the number of examples n,
+One table is live: **[Bounds side by side for one network](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables@bounds-live)** (Unit 14, section 14.5). Set the number of examples n,
 the weights W, the layers L, the bits per weight, the training error, the norms over the margin, and the distance
 from initialization and noise level of a PAC-Bayes posterior, or load a preset such as ResNet-50 on ImageNet. The
 table then shows six bounds with their complexity terms, the bound on the risk, a bar against 1, and whether each
@@ -581,13 +670,13 @@ Each row ends with the numbers of the sections it comes from; select one to open
 tables are clickable like everywhere else. On a phone a table scrolls sideways inside its frame, with its first
 column fixed.
 
-### Clickable definitions
+### [Clickable definitions](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary)
 
 The first time a defined term appears in a section, quiz question, problem or figure, it is underlined with dots.
 Click it, or focus it and press Enter, for a card with the definition, the symbol the notes use for it (for
 example R(f), κ or Π_H(n)), its defining equation, and a link to the section that defines
 it. Terms inside a card open their own cards, with a way back; Escape or a click outside closes it. On a phone the
-card opens at the bottom of the screen. The same 263 terms make up the glossary page.
+card opens at the bottom of the screen. You can look up all 263 terms in the [glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary).
 
 ## Relu, the study pet
 
@@ -615,10 +704,9 @@ finished unit and points to its quiz, and naps during your breaks. **Messages** 
 how often it speaks (often, now and then, or only reminders), and **Tuck Relu away** makes it small. Its notes and
 dates are kept with your progress in this browser; erasing your progress keeps them.
 
-## The focus room
+## [The focus room](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#focus)
 
-The headphones button in the top bar opens the focus room's controls; **Open the focus room** (or `#focus`) opens
-its page.
+Select the headphones button in the top bar for the controls, or [open the focus room](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#focus) to see the timer and settings together.
 
 - **Timer**: sessions of 25, 50 or 90 minutes with breaks of 5, 10 or 20 and a long break after every fourth session.
   A soft chime ends each session, Relu suggests what to do with the break (stand up, look far away, drink water), and
@@ -663,7 +751,7 @@ the row of dots under the start button on the map. There are eight palettes, and
   borders and chart lines clear 3:1, and each palette's three chart colors stay apart for red-green color blindness.
   If you edit a token by hand, check it against those numbers.
 
-## Progress and points
+## [Progress and points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#progress)
 
 - 5 points for a section read, 15 for a mission, 10 for a problem worked, 10 for a quiz question answered correctly
   on the first try. Each is awarded once. 150 points make a level.
