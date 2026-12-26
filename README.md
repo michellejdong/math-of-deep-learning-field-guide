@@ -144,6 +144,8 @@ for Parts V, VI and VII, 4 for Part VIII, 7 for Part IX, 2 for the Generations p
 
 ### Units and the course outline
 
+Each unit title opens that chapter’s **Learn** page in the tutorial on my website.
+
 | Part | Unit | Outline item |
 |---|---|---|
 | Preliminaries | [P1. Probability for learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) | background the outline takes for granted |
@@ -194,16 +196,16 @@ Hybrid Systems and Control; he co-wrote a book on model-based reinforcement lear
 Lyapunov functions with physics-informed networks that solve Zubov's equation, verify them with SMT solvers (the
 LyZNet tool), and compute controllers by policy iteration with such networks. The course may not cover any of this.
 
-- **15. Architectures and their symmetries**: convolution and translation equivariance, residual networks,
+- **[15. Architectures and their symmetries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn)** · convolution and translation equivariance, residual networks,
   vanishing and exploding gradients in recurrent networks and the LSTM, self-attention, and graph networks with the
   Weisfeiler-Leman limit.
-- **16. Networks as dynamical systems**: residual networks as Euler steps, Lyapunov functions and the Lyapunov
+- **[16. Networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn)** · residual networks as Euler steps, Lyapunov functions and the Lyapunov
   equation, physics-informed networks, learning Lyapunov functions from Zubov's equation, and barrier functions as
   safety filters.
-- **17. Reinforcement learning and optimal control**: Markov decision processes, the Bellman contraction and value
+- **[17. Reinforcement learning and optimal control](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn)** · Markov decision processes, the Bellman contraction and value
   iteration, policy gradients, the deadly triad, the linear-quadratic regulator, and policy iteration for nonlinear
   optimal control.
-- **18. Robustness and verification**: adversarial examples, Lipschitz certificates, interval bound propagation,
+- **[18. Robustness and verification](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn)** · adversarial examples, Lipschitz certificates, interval bound propagation,
   exact verification with mixed-integer programs and why it is NP-complete, and checking learned controllers.
 
 Each has the same five stages as the other units, with 4 or 5 diagrams in the notes, a figure under Play with three
@@ -216,15 +218,15 @@ Part VI adds four more units that are not tied to the instructor's research: top
 textbooks on the theory of deep learning now cover, each answering a question that Parts I to IV leave open. Like
 Part V, they are this guide's choice, not the course's.
 
-- **19. Infinite width and the neural tangent kernel**: kernels and random features, the neural tangent kernel and
+- **[19. Infinite width and the neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn)** · kernels and random features, the neural tangent kernel and
   training in function space, why the kernel of a wide network stays fixed, convergence of gradient descent on wide
   networks, and lazy training against feature learning.
-- **20. The implicit bias of gradient descent**: the closest interpolant, the maximum-margin limit on separable data
+- **[20. The implicit bias of gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn)** · the closest interpolant, the maximum-margin limit on separable data
   and its 1/log t rate, mirror descent, diagonal linear networks and the scale of initialization, and why large
   steps select flat minima.
-- **21. Initialization and normalization**: the variance and gradient recursions of a random deep network, the He and
+- **[21. Initialization and normalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn)** · the variance and gradient recursions of a random deep network, the He and
   Glorot scales, order, chaos and the edge of chaos, batch and layer normalization, and scale invariance.
-- **22. Generative models and diffusion**: maximum likelihood and normalizing flows, the evidence lower bound and
+- **[22. Generative models and diffusion](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn)** · maximum likelihood and normalizing flows, the evidence lower bound and
   variational autoencoders, the optimal discriminator of a GAN, scores, Langevin dynamics and denoising score
   matching, and the forward and reverse processes of diffusion models.
 
@@ -239,30 +241,30 @@ chosen and where they fit.
 Five units come before Part I, on the machine learning that the outline takes for granted. They skip linear algebra
 and calculus.
 
-- **P1. Probability for learning**: probability spaces and σ-algebras, random variables and expectation,
+- **[P1. Probability for learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn)** · probability spaces and σ-algebras, random variables and expectation,
   conditioning, Gaussians, and the inequalities the generalization bounds use.
-- **P2. Linear models and maximum likelihood**: least squares, maximum likelihood and where the losses come from,
+- **[P2. Linear models and maximum likelihood](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn)** · least squares, maximum likelihood and where the losses come from,
   logistic and softmax regression, and features.
-- **P3. Bias, variance and model selection**: under- and overfitting, the bias-variance decomposition, ridge
+- **[P3. Bias, variance and model selection](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn)** · under- and overfitting, the bias-variance decomposition, ridge
   and lasso, cross-validation and early stopping.
-- **P4. Classical methods**: nearest neighbors, decision trees, bagging and random forests, boosting, and which to use
+- **[P4. Classical methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn)** · nearest neighbors, decision trees, bagging and random forests, boosting, and which to use
   when.
-- **P5. Unsupervised learning**: principal components, k-means, Gaussian mixtures and the EM algorithm, and
+- **[P5. Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn)** · principal components, k-means, Gaussian mixtures and the EM algorithm, and
   autoencoders.
 
 ### Part VII: advanced topics
 
 Part VII goes further than Parts V and VI while staying general:
 
-- **23. Mean-field networks and feature learning**: the NTK and mean-field scalings, units as particles and the
+- **[23. Mean-field networks and feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn)** · the NTK and mean-field scalings, units as particles and the
   Wasserstein gradient flow, convexity in the distribution of units, the maximal update parametrization, and what
   learned features buy over kernels.
-- **24. Random matrices, PCA in high dimensions and benign overfitting**: the Marchenko–Pastur law, the BBP
+- **[24. Random matrices, PCA in high dimensions and benign overfitting](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn)** · the Marchenko-Pastur law, the BBP
   transition, ridge and ridgeless regression in high dimensions, and the effective-rank conditions for benign
   overfitting.
-- **25. Adaptive optimizers and schedules**: preconditioning, AdaGrad and its regret, RMSProp, Adam and AdamW and
+- **[25. Adaptive optimizers and schedules](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn)** · preconditioning, AdaGrad and its regret, RMSProp, Adam and AdamW and
   when Adam fails, and learning-rate schedules, noise and batch size on a noisy quadratic.
-- **26. Scaling laws**: power laws in size, data and compute, compute-optimal allocation, where power laws come
+- **[26. Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn)** · power laws in size, data and compute, compute-optimal allocation, where power laws come
   from, and how to fit and extrapolate them.
 
 ### Part VIII: algorithmic approximation
@@ -270,14 +272,14 @@ Part VII goes further than Parts V and VI while staying general:
 Part VIII follows a newer line of work, by Kratsios and co-authors and in the o-minimal literature, that measures
 what a network costs by algorithmic complexity instead of smoothness.
 
-- **27. Definable networks and o-minimality**: o-minimal structures, cell decomposition and uniform finiteness,
+- **[27. Definable networks and o-minimality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn)** · o-minimal structures, cell decomposition and uniform finiteness,
   Pfaffian functions, which activations are definable (with the formats of their Pfaffian chains), why one sine unit
   has infinite VC-dimension while every definable architecture has finite sample complexity, and the
   Kurdyka–Łojasiewicz inequality.
-- **28. Circuits and algorithms as networks**: circuits, their size and depth, Boolean gates and comparators as exact
+- **[28. Circuits and algorithms as networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn)** · circuits, their size and depth, Boolean gates and comparators as exact
   ReLU units, the theorem that compiles a circuit into a network, min-plus algebra with shortest paths and sorting
   networks, and power iteration, Newton steps and ODE solvers as deep networks.
-- **29. Regularity, adaptivity and complexity**: why fixed-size tame networks are not universal and superexpressive
+- **[29. Regularity, adaptivity and complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn)** · why fixed-size tame networks are not universal and superexpressive
   activations are not tame, rates for Hölder, Besov and analytic targets, graded knots and nonlinear approximation,
   and a square root against a Brownian path: the same smoothness, very different costs.
 
@@ -290,21 +292,21 @@ in a term.
 Unit 15 gives each architecture one section. Part IX gives each family a unit of its own, with the theory behind
 what it is good and bad at:
 
-- **30. Convolutional networks**: the convolution theorem and frequency responses, the receptive field of a stack and
+- **[30. Convolutional networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn)** · the convolution theorem and frequency responses, the receptive field of a stack and
   why its effective part grows only like the square root of the depth, strides and aliasing, Mallat's scattering
   transform and stability to deformations, and group convolutions with what equivariance buys in samples.
-- **31. Recurrent networks and state space models**: backpropagation through time and gates, recurrent networks as
+- **[31. Recurrent networks and state space models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn)** · backpropagation through time and gates, recurrent networks as
   universal computers and what finite precision leaves of that, linear recurrences as convolutions and the curse of
   memory, the HiPPO-LegS recurrence with a full proof, S4 and selective (Mamba) state space models, and parallel
   scans.
-- **32. Transformers**: attention as a kernel smoother and a modern Hopfield network, rotary position embeddings,
+- **[32. Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn)** · attention as a kernel smoother and a modern Hopfield network, rotary position embeddings,
   why pure attention collapses tokens together and what skip connections and layer normalization do about it,
   in-context learning as gradient descent and induction heads, and the limits of fixed-depth transformers, chain of
   thought and linear attention as a recurrence.
-- **33. Graph neural networks**: message passing and why sum aggregation is injective on multisets while mean and max
+- **[33. Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn)** · message passing and why sum aggregation is injective on multisets while mean and max
   are not, the Weisfeiler–Leman limit and how to go past it, spectral filters and the GCN as a low-pass filter,
   oversmoothing and personalized PageRank, and oversquashing with curvature and rewiring.
-- **34. Neural operators**: learning maps between function spaces and discretization invariance, the universal
+- **[34. Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn)** · learning maps between function spaces and discretization invariance, the universal
   approximation theorem for operators, DeepONet and its reconstruction bound, Fourier neural operators and zero-shot
   super-resolution, the curse of parametric complexity, and physics-informed operator learning.
 
@@ -864,7 +866,7 @@ The [lecture notes and papers](#lecture-notes-and-papers) are available through 
 
 ## Mathematical reference
 
-Use the unit numbers below to jump to a topic. Expand a unit to see the statements, why they matter, the terms used in that unit, and its formulas. The section links open the corresponding notes, including proofs and worked examples where available.
+Choose a number below to jump to a unit in this README. Click the unit title to open the chapter on my website, or expand the list under the title to see the statements, explanations, terms, and formulas here. The section links take you to the corresponding notes, including proofs and worked examples where available.
 
 The statements and explanations follow the field guide, with a few assumptions made explicit so you can read each result on its own. For example, **Lemma 7.2** is the second numbered statement in Unit 7. It appears in [Section 7.1](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@descent). Units 1 to 14 follow the Waterloo outline. P1 to P5 cover the background, and Units 15 to 34 go further.
 
@@ -883,9 +885,9 @@ The 220 numbered entries include 30 definitions, 77 theorems, 91 propositions, 7
 | VIII. Algorithmic approximation | [27](#unit-27-definable-networks-and-o-minimality) · [28](#unit-28-circuits-and-algorithms-as-networks) · [29](#unit-29-regularity-adaptivity-and-complexity) |
 | IX. Neural network families | [30](#unit-30-convolutional-networks) · [31](#unit-31-recurrent-networks-and-state-space-models) · [32](#unit-32-transformers) · [33](#unit-33-graph-neural-networks) · [34](#unit-34-neural-operators) |
 
-### Unit P1. Probability for learning
+### [Unit P1. Probability for learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn)
 
-What does conditioning tell us about the best prediction we can make with the information we have? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn)
+What does conditioning tell us about the best prediction we can make with the information we have?
 
 <details>
 <summary>11 numbered entries · 11 terms · 4 formulas</summary>
@@ -1016,9 +1018,9 @@ $`\displaystyle \mathbb P(X\ge t)\le\frac{\mathbb EX}t,\qquad\mathbb P(|X-\mathb
 
 </details>
 
-### Unit P2. Linear models and maximum likelihood
+### [Unit P2. Linear models and maximum likelihood](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn)
 
-Why do Gaussian errors lead to least squares and binary labels to a logistic loss? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn)
+Why do Gaussian errors lead to least squares and binary labels to a logistic loss?
 
 <details>
 <summary>8 numbered entries · 4 terms · 4 formulas</summary>
@@ -1126,9 +1128,9 @@ $`\displaystyle \hat w_{\mathrm{MAP}}=\Bigl(X^\top X+\tfrac{\sigma^2}{\tau^2}I\B
 
 </details>
 
-### Unit P3. Bias, variance and model selection
+### [Unit P3. Bias, variance and model selection](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn)
 
-Why can a closer fit to the training data give a worse prediction on the next sample? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn)
+Why can a closer fit to the training data give a worse prediction on the next sample?
 
 <details>
 <summary>7 numbered entries · 6 terms · 5 formulas</summary>
@@ -1234,9 +1236,9 @@ $`\displaystyle 1-(1-\eta d^2)^t\ \approx\ \frac{d^2}{d^2+1/(\eta t)}`$
 
 </details>
 
-### Unit P4. Classical methods
+### [Unit P4. Classical methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn)
 
-How do neighbors, trees and ensembles make predictions, and when does averaging help? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn)
+How do neighbors, trees and ensembles make predictions, and when does averaging help?
 
 <details>
 <summary>5 numbered entries · 5 terms · 4 formulas</summary>
@@ -1321,9 +1323,9 @@ $`\displaystyle \frac1n\sum_i\mathbf 1[H(x_i)\ne y_i]\le\prod_t2\sqrt{\varepsilo
 
 </details>
 
-### Unit P5. Unsupervised learning
+### [Unit P5. Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn)
 
-What do we learn by keeping the directions of largest variance or by looking for clusters? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn)
+What do we learn by keeping the directions of largest variance or by looking for clusters?
 
 <details>
 <summary>4 numbered entries · 6 terms · 4 formulas</summary>
@@ -1395,9 +1397,9 @@ $`\displaystyle \begin{gathered}r_{ij}=\frac{\pi_j\mathcal N(x_i;\mu_j,\Sigma_j)
 
 </details>
 
-### Unit 1. The learning problem
+### [Unit 1. The learning problem](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn)
 
-How do the sample, the model class and the training algorithm each affect the risk? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn)
+How do the sample, the model class and the training algorithm each affect the risk?
 
 <details>
 <summary>5 numbered entries · 15 terms · 4 formulas</summary>
@@ -1530,9 +1532,9 @@ $`\displaystyle \mathbb P\bigl(|\bar Z-\mathbb E\bar Z|\ge t\bigr)\le2e^{-2nt^2}
 
 </details>
 
-### Unit 2. Neural networks
+### [Unit 2. Neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn)
 
-Which functions can we build by composing layers, and how do we differentiate them? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn)
+Which functions can we build by composing layers, and how do we differentiate them?
 
 <details>
 <summary>4 numbered entries · 13 terms · 3 formulas</summary>
@@ -1623,9 +1625,9 @@ $`\displaystyle \begin{gathered}|x|=\mathrm{ReLU}(x)+\mathrm{ReLU}(-x),\quad x=\
 
 </details>
 
-### Unit 3. Universal approximation
+### [Unit 3. Universal approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn)
 
-If we keep adding units, which continuous functions can we approximate as closely as we like? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn)
+If we keep adding units, which continuous functions can we approximate as closely as we like?
 
 <details>
 <summary>2 numbered entries · 4 terms · 1 formula</summary>
@@ -1683,9 +1685,9 @@ $`\displaystyle \overline{\mathrm{span}\{\sigma(w\cdot x+b)\}}=C(K)\iff\sigma\te
 
 </details>
 
-### Unit 4. Rates of approximation
+### [Unit 4. Rates of approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn)
 
-How many units do we need for an error of at most $`\varepsilon`$? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn)
+How many units do we need for an error of at most $`\varepsilon`$?
 
 <details>
 <summary>3 numbered entries · 3 terms · 2 formulas</summary>
@@ -1740,9 +1742,9 @@ $`\displaystyle E_N\bigl(\text{unit ball of }W^{s,\infty}([0,1]^d)\bigr)\asymp N
 
 </details>
 
-### Unit 5. Benefits of depth
+### [Unit 5. Benefits of depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn)
 
-When can a few more layers replace exponentially many units? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn)
+When can a few more layers replace exponentially many units?
 
 <details>
 <summary>5 numbered entries · 3 terms · 4 formulas</summary>
@@ -1815,9 +1817,9 @@ $`\displaystyle \text{depth }O(\log(1/\varepsilon)),\qquad O\bigl(\varepsilon^{-
 
 </details>
 
-### Unit 6. The curse of dimensionality
+### [Unit 6. The curse of dimensionality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn)
 
-Where does the dimension enter a rate, and when can the target’s structure help? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn)
+Where does the dimension enter a rate, and when can the target’s structure help?
 
 <details>
 <summary>3 numbered entries · 3 terms · 2 formulas</summary>
@@ -1880,9 +1882,9 @@ $`\displaystyle \Bigl\|f-\frac1n\sum_{i=1}^ng_i\Bigr\|^2\le\frac cn\quad\text{fo
 
 </details>
 
-### Unit 7. Gradient descent
+### [Unit 7. Gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn)
 
-What does one gradient step guarantee, and what additional assumptions give a faster rate? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn)
+What does one gradient step guarantee, and what additional assumptions give a faster rate?
 
 <details>
 <summary>8 numbered entries · 8 terms · 5 formulas</summary>
@@ -1992,9 +1994,9 @@ $`\displaystyle \text{stable}\iff\eta<\frac2L;\qquad\eta=\frac2{L+\mu}\ \text{co
 
 </details>
 
-### Unit 8. Acceleration
+### [Unit 8. Acceleration](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn)
 
-Why can momentum help on a long, narrow quadratic, and which guarantees extend to other losses? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn)
+Why can momentum help on a long, narrow quadratic, and which guarantees extend to other losses?
 
 <details>
 <summary>4 numbered entries · 6 terms · 4 formulas</summary>
@@ -2086,9 +2088,9 @@ $`\displaystyle \ddot X+\frac3t\dot X+\nabla f(X)=0\quad\Longrightarrow\quad f(X
 
 </details>
 
-### Unit 9. Stochastic gradient descent
+### [Unit 9. Stochastic gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn)
 
-What changes when we replace the full gradient by an estimate from a mini-batch? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn)
+What changes when we replace the full gradient by an estimate from a mini-batch?
 
 <details>
 <summary>3 numbered entries · 5 terms · 3 formulas</summary>
@@ -2159,9 +2161,9 @@ $`\displaystyle \mathbb E\,f(x_t)-f^\star\le(1-\eta\mu)^t\bigl(f(x_0)-f^\star\bi
 
 </details>
 
-### Unit 10. Saddle points
+### [Unit 10. Saddle points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn)
 
-What can we conclude from a small gradient when the loss has saddle points? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn)
+What can we conclude from a small gradient when the loss has saddle points?
 
 <details>
 <summary>2 numbered entries · 5 terms · 1 formula</summary>
@@ -2216,9 +2218,9 @@ $`\displaystyle k\approx\frac{\ln(1/\delta)}{\ln(1+\eta|\lambda|)}`$
 
 </details>
 
-### Unit 11. Uniform convergence and VC-dimension
+### [Unit 11. Uniform convergence and VC-dimension](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn)
 
-How many different labelings can the model realize on the same sample? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn)
+How many different labelings can the model realize on the same sample?
 
 <details>
 <summary>5 numbered entries · 8 terms · 4 formulas</summary>
@@ -2304,9 +2306,9 @@ $`\displaystyle \mathrm{VC}(\text{half-spaces in }\mathbb R^d)=d+1,\qquad\mathrm
 
 </details>
 
-### Unit 12. Rademacher complexity
+### [Unit 12. Rademacher complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn)
 
-How well can the class fit random signs, and what does that say about its generalization error? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn)
+How well can the class fit random signs, and what does that say about its generalization error?
 
 <details>
 <summary>4 numbered entries · 5 terms · 4 formulas</summary>
@@ -2409,9 +2411,9 @@ $`\displaystyle R(f)\le\hat R_\gamma(f)+\frac2\gamma\,\mathfrak R_n(\mathcal F)+
 
 </details>
 
-### Unit 13. PAC-Bayes bounds
+### [Unit 13. PAC-Bayes bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn)
 
-What does it cost to choose a distribution over predictors after seeing the data? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn)
+What does it cost to choose a distribution over predictors after seeing the data?
 
 <details>
 <summary>2 numbered entries · 5 terms · 2 formulas</summary>
@@ -2478,9 +2480,9 @@ $`\displaystyle \mathrm{KL}\bigl(N(w,\sigma^2I)\,\|\,N(w_0,\sigma^2I)\bigr)=\fra
 
 </details>
 
-### Unit 14. Rethinking generalization
+### [Unit 14. Rethinking generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn)
 
-How can the same network memorize random labels and generalize on real ones? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn)
+How can the same network memorize random labels and generalize on real ones?
 
 <details>
 <summary>2 numbered entries · 6 terms · 2 formulas</summary>
@@ -2556,9 +2558,9 @@ $`\displaystyle w^\dagger=X^\top(XX^\top)^{-1}y`$
 
 </details>
 
-### Unit 15. Architectures and their symmetries
+### [Unit 15. Architectures and their symmetries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn)
 
-Which symmetries do convolutions, attention and message passing preserve? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn)
+Which symmetries do convolutions, attention and message passing preserve?
 
 <details>
 <summary>11 numbered entries · 12 terms · 4 formulas</summary>
@@ -2682,9 +2684,9 @@ $`\displaystyle \begin{gathered} \mathrm{Attn}(X)=\mathrm{softmax}\Bigl(\frac{QK
 
 </details>
 
-### Unit 16. Networks as dynamical systems
+### [Unit 16. Networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn)
 
-When can we treat a residual network as a discretized flow and certify its stability? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn)
+When can we treat a residual network as a discretized flow and certify its stability?
 
 <details>
 <summary>10 numbered entries · 8 terms · 4 formulas</summary>
@@ -2800,9 +2802,9 @@ $`\displaystyle \nabla h\cdot f\ge-\kappa h\ \Longrightarrow\ h(x(t))\ge e^{-\ka
 
 </details>
 
-### Unit 17. Reinforcement learning and optimal control
+### [Unit 17. Reinforcement learning and optimal control](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn)
 
-How does a reward several steps in the future change the action we take now? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn)
+How does a reward several steps in the future change the action we take now?
 
 <details>
 <summary>10 numbered entries · 6 terms · 3 formulas</summary>
@@ -2900,9 +2902,9 @@ $`\displaystyle \begin{gathered}P=Q+A^\top PA-A^\top PB(R+B^\top PB)^{-1}B^\top 
 
 </details>
 
-### Unit 18. Robustness and verification
+### [Unit 18. Robustness and verification](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn)
 
-How can we certify that every input in a neighborhood gets the same label? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn)
+How can we certify that every input in a neighborhood gets the same label?
 
 <details>
 <summary>6 numbered entries · 6 terms · 4 formulas</summary>
@@ -2986,9 +2988,9 @@ $`\displaystyle y=\max(0,z)\iff y\ge0,\ y\ge z,\ y\le ua,\ y\le z-l(1-a),\ a\in\
 
 </details>
 
-### Unit 19. Infinite width and the neural tangent kernel
+### [Unit 19. Infinite width and the neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn)
 
-When does a wide network train like a kernel method? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn)
+When does a wide network train like a kernel method?
 
 <details>
 <summary>10 numbered entries · 9 terms · 6 formulas</summary>
@@ -3105,9 +3107,9 @@ $`\displaystyle m=\Omega\Bigl(\frac{n^6}{\lambda_0^4\delta^3}\Bigr)\ \Longrighta
 
 </details>
 
-### Unit 20. The implicit bias of gradient descent
+### [Unit 20. The implicit bias of gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn)
 
-If several predictors fit all the labels, which one does the training algorithm choose? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn)
+If several predictors fit all the labels, which one does the training algorithm choose?
 
 <details>
 <summary>6 numbered entries · 7 terms · 5 formulas</summary>
@@ -3200,9 +3202,9 @@ $`\displaystyle \lambda_{\max}\bigl(\nabla^2L(\theta^\star)\bigr)>\frac2\eta\ \L
 
 </details>
 
-### Unit 21. Initialization and normalization
+### [Unit 21. Initialization and normalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn)
 
-How do we keep activations and gradients at useful scales as depth grows? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn)
+How do we keep activations and gradients at useful scales as depth grows?
 
 <details>
 <summary>7 numbered entries · 6 terms · 3 formulas</summary>
@@ -3282,9 +3284,9 @@ $`\displaystyle L(cw)=L(w)\ \Longrightarrow\ w\cdot\nabla L(w)=0,\qquad\|w-\eta\
 
 </details>
 
-### Unit 22. Generative models and diffusion
+### [Unit 22. Generative models and diffusion](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn)
 
-What does a model learn when we train it to undo a small amount of noise? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn)
+What does a model learn when we train it to undo a small amount of noise?
 
 <details>
 <summary>9 numbered entries · 11 terms · 6 formulas</summary>
@@ -3403,9 +3405,9 @@ $`\displaystyle \begin{gathered} dY_s=\bigl[\tfrac12\beta Y_s+\beta\,\nabla\log 
 
 </details>
 
-### Unit 23. Mean-field networks and feature learning
+### [Unit 23. Mean-field networks and feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn)
 
-When do individual features move a nonvanishing distance as the width grows? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn)
+When do individual features move a nonvanishing distance as the width grows?
 
 <details>
 <summary>6 numbered entries · 3 terms · 2 formulas</summary>
@@ -3481,9 +3483,9 @@ $`\displaystyle \|\Delta\theta_j\|\sim\eta\,m^{\alpha-1}\quad\text{with step }\e
 
 </details>
 
-### Unit 24. Random matrices, PCA in high dimensions and benign overfitting
+### [Unit 24. Random matrices, PCA in high dimensions and benign overfitting](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn)
 
-What happens when the dimension and sample size grow at the same rate? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn)
+What happens when the dimension and sample size grow at the same rate?
 
 <details>
 <summary>4 numbered entries · 4 terms · 4 formulas</summary>
@@ -3567,9 +3569,9 @@ $`\displaystyle R(\hat\beta)\lesssim\|\beta\|^2\|\Sigma\|\sqrt{\tfrac{r_0}n}+\si
 
 </details>
 
-### Unit 25. Adaptive optimizers and schedules
+### [Unit 25. Adaptive optimizers and schedules](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn)
 
-How do rescaling a gradient and changing the learning rate affect training? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn)
+How do rescaling a gradient and changing the learning rate affect training?
 
 <details>
 <summary>5 numbered entries · 7 terms · 3 formulas</summary>
@@ -3650,9 +3652,9 @@ $`\displaystyle \mathbb Ex_{t+1,i}^2=(1-\eta h_i)^2\,\mathbb Ex_{t,i}^2+\frac{\e
 
 </details>
 
-### Unit 26. Scaling laws
+### [Unit 26. Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn)
 
-Given a fixed amount of computation, how should we divide it between model size and training data? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn)
+Given a fixed amount of computation, how should we divide it between model size and training data?
 
 <details>
 <summary>3 numbered entries · 3 terms · 2 formulas</summary>
@@ -3717,9 +3719,9 @@ $`\displaystyle L(N,n)=\tau(N)+\bigl(\sigma^2+\tau(N)\bigr)\frac N{n-N-1},\qquad
 
 </details>
 
-### Unit 27. Definable networks and o-minimality
+### [Unit 27. Definable networks and o-minimality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn)
 
-How can a restriction on the shapes of definable sets bound the capacity of a network? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn)
+How can a restriction on the shapes of definable sets bound the capacity of a network?
 
 <details>
 <summary>8 numbered entries · 7 terms · 5 formulas</summary>
@@ -3817,9 +3819,9 @@ $`\displaystyle \psi'\bigl(f(x)-f^\star\bigr)\,\|\nabla f(x)\|\ge1\ \Rightarrow\
 
 </details>
 
-### Unit 28. Circuits and algorithms as networks
+### [Unit 28. Circuits and algorithms as networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn)
 
-How much depth and width does it take to implement an algorithm as a network? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn)
+How much depth and width does it take to implement an algorithm as a network?
 
 <details>
 <summary>5 numbered entries · 6 terms · 4 formulas</summary>
@@ -3895,9 +3897,9 @@ $`\displaystyle \begin{gathered} v_{t+1}=\frac{Av_t}{\|Av_t\|}, \\ \bigl|v_T^\to
 
 </details>
 
-### Unit 29. Regularity, adaptivity and complexity
+### [Unit 29. Regularity, adaptivity and complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn)
 
-Why can two functions of the same smoothness require very different numbers of parameters? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn)
+Why can two functions of the same smoothness require very different numbers of parameters?
 
 <details>
 <summary>5 numbered entries · 6 terms · 4 formulas</summary>
@@ -3985,9 +3987,9 @@ $`\displaystyle \mathbb P\Bigl(\min_{j\le2^b}\|B-c_j\|_\infty\le\varepsilon\Bigr
 
 </details>
 
-### Unit 30. Convolutional networks
+### [Unit 30. Convolutional networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn)
 
-How do filters, strides and nonlinearities change the frequencies in a signal? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn)
+How do filters, strides and nonlinearities change the frequencies in a signal?
 
 <details>
 <summary>7 numbered entries · 7 terms · 5 formulas</summary>
@@ -4086,9 +4088,9 @@ $`\displaystyle (f\star\psi)(g)=\sum_{h\in G}f(h)\,\psi(h^{-1}g),\qquad L\lambda
 
 </details>
 
-### Unit 31. Recurrent networks and state space models
+### [Unit 31. Recurrent networks and state space models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn)
 
-How can a recurrent model retain distant inputs and still train in parallel? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn)
+How can a recurrent model retain distant inputs and still train in parallel?
 
 <details>
 <summary>8 numbered entries · 8 terms · 5 formulas</summary>
@@ -4202,9 +4204,9 @@ $`\displaystyle q=\sum_i(2b_i+1)4^{-i},\quad\mathrm{top}=\sigma(4q-2),\quad q\ma
 
 </details>
 
-### Unit 32. Transformers
+### [Unit 32. Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn)
 
-When can attention implement a recurrence or a gradient step? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn)
+When can attention implement a recurrence or a gradient step?
 
 <details>
 <summary>4 numbered entries · 10 terms · 5 formulas</summary>
@@ -4306,9 +4308,9 @@ $`\displaystyle S_t=S_{t-1}+\phi(k_t)v_t^\top,\quad z_t=z_{t-1}+\phi(k_t),\qquad
 
 </details>
 
-### Unit 33. Graph neural networks
+### [Unit 33. Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn)
 
-What can a node infer from its neighbors, and what information disappears with depth? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn)
+What can a node infer from its neighbors, and what information disappears with depth?
 
 <details>
 <summary>6 numbered entries · 9 terms · 6 formulas</summary>
@@ -4402,9 +4404,9 @@ $`\displaystyle \Bigl\|\frac{\partial h_v^{(r)}}{\partial x_u}\Bigr\|\le w^r\,(\
 
 </details>
 
-### Unit 34. Neural operators
+### [Unit 34. Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn)
 
-How can a network learn a map from one function to another and work on different grids? [Open the unit](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn)
+How can a network learn a map from one function to another and work on different grids?
 
 <details>
 <summary>3 numbered entries · 7 terms · 5 formulas</summary>
