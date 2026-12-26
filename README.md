@@ -1,34 +1,109 @@
 # Mathematics of deep learning field guide
 
-An interactive study site for the theory of deep learning, in thirty-nine units. Fourteen follow the published
-outline of AMATH 446/646, Introduction to the Mathematics of Deep Learning, at the University of Waterloo: an
-introduction to learning with neural networks, then approximation, optimization and generalization. Five
-Preliminaries come before them, on the machine learning that the outline takes for granted. Twenty more go beyond
-the outline. Part V covers topics close to the instructor's research: other architectures, networks as dynamical
-systems, reinforcement learning, and verification. Part VI covers topics that most courses on the theory of deep
-learning now touch: the neural tangent kernel, the implicit bias of gradient descent, initialization and
-normalization, and generative models with diffusion. Part VII goes further, with mean-field networks, random
-matrices, adaptive optimizers and scaling laws. Part VIII covers algorithmic approximation: definable networks and
-o-minimality, circuits and algorithms as networks, and what accuracy costs from rough targets to analytic ones.
-Part IX takes the families of networks used in practice one at a time: convolutional networks, recurrent networks
-and state space models, transformers, graph neural networks, and neural operators.
+**[Open the AMATH deep learning course tutorial](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/)** · [Cheat sheet (PDF)](cheatsheet.pdf) · [Lecture notes and papers](#lecture-notes-and-papers) · [All 39 units](#units-and-the-course-outline) · [Download the guide](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip)
 
-## Open it
+How well can a neural network approximate a function? Can gradient descent find the weights? If the network fits the training data, what can we say about its error on new data?
 
-1. Unzip the folder anywhere.
-2. Open `index.html` in a browser (double-click it).
+[The three errors](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@three) in Unit 1 give a way to keep these questions separate. They come up again in [approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn), [optimization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn) and [generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn).
 
-Nothing to install and no server to run. Everything the site needs is in this folder, so it works offline. Keep the
-folder together: `index.html` loads the files in `css`, `js`, `data` and `assets`.
+This is an independent study guide for AMATH 446/646, *Introduction to the Mathematics of Deep Learning*, at the University of Waterloo. In Winter 2025 and Winter 2026, Waterloo offered the topic as [AMATH 495/900](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course).
 
-One thing needs a web server: playing the videos inside the page. Opened from disk, each video card opens the video
-on YouTube instead. To play them in place, open a terminal in this folder, run
+Units 1 to 14 follow the department's [published outline](https://uwaterloo.ca/applied-mathematics/current-undergraduates/undergraduate-course-list). The five [Preliminaries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) cover the probability and machine learning the outline takes for granted. The last twenty units go beyond it, from [networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) to [neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn). The notes, figures and problems are the guide's own.
 
+## Try one unit
+
+For example, how big a step can gradient descent take before it starts to diverge?
+
+1. **[Learn](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@step)**. In Unit 7, compare the step size $1/L$ with the stability threshold $2/L$ on a quadratic.
+2. **[Play](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-play)**. Leave the condition number at 10. Move the slider for $\eta L$ from 1 to 2, then just past 2. Watch the path in the valley and the graph of the loss. What happens to the steepest component at exactly 2?
+3. **[Prove](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-prove)**. Try the $O(1/k)$ rate for a smooth convex function. Write the inequality for one step and see which terms cancel when you sum. Then compare your proof with the worked solution.
+4. **[Quiz](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-quiz)**. Check the step size on a one-dimensional quadratic. Each answer comes with an explanation.
+5. **[Sources](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-sources)**. Read [Garrigos and Gower](https://arxiv.org/abs/2301.11235) for the convergence proofs. For linear convergence without strong convexity, go back to the [Polyak-Łojasiewicz inequality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@pl).
+
+## Cheat sheet and reference pages
+
+[Open the eight-page PDF](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf) or [view it on GitHub](cheatsheet.pdf). The first two pages fit on the two sides of one sheet. In the [interactive cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet), the section numbers under each block take you back to the notes.
+
+| PDF page | What to look up |
+|---|---|
+| [1](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=1) | Risk, backpropagation, density, rates, depth and the gradient descent bounds |
+| [2](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=2) | Acceleration, SGD, saddle points, generalization bounds, proof techniques and common mistakes |
+| [3](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=3) | Probability, likelihood, bias and variance, classical methods and unsupervised learning |
+| [4](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=4) | Symmetries, dynamics, reinforcement learning and verification |
+| [5](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=5) | Wide networks, implicit bias, initialization, normalization and diffusion |
+| [6](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=6) | Mean-field networks, random matrices, adaptive optimizers and scaling laws |
+| [7](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=7) | Definability, circuits, regularity and approximation complexity |
+| [8](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/cheatsheet.pdf#page=8) | Convolutions, recurrent networks, state space models, transformers, graph networks and neural operators |
+
+Use the [glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary) to look up a symbol, the [formula sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#sheet) to check hypotheses and the [tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables) to compare bounds. The [concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web) shows how the results depend on one another.
+
+## Lecture notes and papers
+
+These are suggested readings to go with the guide. The [course page](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course) gives the university's description. Each unit has its own **Sources** page, and the [library](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#library) lets you filter by unit or kind of source.
+
+| Notes | Where to start |
+|---|---|
+| Tengyu Ma, [Lecture Notes for Machine Learning Theory](https://github.com/tengyuma/cs229m_notes/blob/main/master.pdf) (Stanford CS229M, [PDF](https://raw.githubusercontent.com/tengyuma/cs229m_notes/main/master.pdf)) | Start with Chapter 1 for empirical risk minimization. For [Units 11 and 12](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn), read Sections 4.1 and 4.2 on uniform convergence, then 4.4 and 4.5 on Rademacher complexity. Chapters 5 and 6 work out bounds for specific models. |
+| Chinmay Hegde, [Foundations of Deep Learning](https://chinmayhegde.github.io/fodl/) (NYU) | Compare [memorization](https://chinmayhegde.github.io/fodl/representation01/) with [universal approximation](https://chinmayhegde.github.io/fodl/representation02/) before [Unit 5 on depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn). The [optimization primer](https://chinmayhegde.github.io/fodl/optimization01/) leads into Unit 7. |
+| Bruno Loureiro, [Topics on the mathematics of deep learning](https://brloureiro.github.io/teaching/iasd2026) (course page and chapter schedule) | Chapters 2 and 3 connect dimension with approximation. Chapters 5 and 6 use random matrices to study ridge regression and double descent. Compare with [Unit 24](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn). |
+| Mufan Li, [Lecture Notes on Neural Network Scaling Limits](https://mufan-li.github.io/files/Lecture%20Notes/nn_scaling.pdf) (Waterloo STAT 946, draft PDF) | Compare Chapter 2 on the [neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn) with Chapter 4 on [feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn). What changes during training in each limit? Chapter 3 treats double descent and Chapter 5 treats depth scaling. |
+
+<details>
+<summary>Waterloo STAT 946 · All 19 scribed lectures (PDFs)</summary>
+
+These are the student notes for [Mufan Li's Fall 2025 course](https://mufan-li.github.io/teaching/2025-fall-946). Each number opens a separate PDF.
+
+| Topic | Lecture | Related unit |
+|---|---|---|
+| Motivation and scaling limits | [1](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_1.pdf) · [2](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_2.pdf) | [19. Infinite width](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn) |
+| Gaussian processes and the neural tangent kernel | [3](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_3.pdf) · [4](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_4.pdf) · [5](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_5.pdf) · [6](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_6.pdf) | [19. Infinite width](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn) |
+| Random matrices, random projections and double descent | [7](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_7.pdf) · [8](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_8.pdf) · [9](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_9.pdf) · [10](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_10.pdf) | [24. Random matrices](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn) |
+| Feature learning and mean-field limits | [11](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_11.pdf) · [12](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_12.pdf) · [13](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_13.pdf) | [23. Mean-field networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn) |
+| Depth scaling and covariance dynamics | [14](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_14.pdf) · [15](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_15.pdf) · [16](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_16.pdf) · [17](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_17.pdf) · [18](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_18.pdf) | [16. Networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) |
+| Feature learning in the proportional limit | [19](https://mufan-li.github.io/files/STAT946_F2025_Scribe/STAT_946_Lecture_19.pdf) | [23. Feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn) |
+
+</details>
+
+<details>
+<summary>NYU Foundations of Deep Learning · Introduction and nine chapters</summary>
+
+- [Introduction](https://chinmayhegde.github.io/fodl/introduction/)
+- **Representation** · [Memorization](https://chinmayhegde.github.io/fodl/representation01/) · [Universal approximation](https://chinmayhegde.github.io/fodl/representation02/) · [Depth separation](https://chinmayhegde.github.io/fodl/representation03/)
+- **Optimization** · [Gradient descent](https://chinmayhegde.github.io/fodl/optimization01/) · [Wide networks and the neural tangent kernel](https://chinmayhegde.github.io/fodl/optimization02/) · [The PL* condition (outline)](https://chinmayhegde.github.io/fodl/optimization03/)
+- **Generalization** · [Implicit bias](https://chinmayhegde.github.io/fodl/generalization01/) · [PAC learning](https://chinmayhegde.github.io/fodl/generalization02/) · [Algorithmic stability](https://chinmayhegde.github.io/fodl/generalization03/)
+
+</details>
+
+<details>
+<summary>38 more books, papers and sets of notes, grouped by topic</summary>
+
+**Across the course.** [Petersen and Zech](https://arxiv.org/abs/2407.18384) follow the same three errors as Unit 1. [Telgarsky](https://mjt.cs.illinois.edu/dlt/) gives compact proofs and [Berner, Grohs, Kutyniok and Petersen](https://arxiv.org/abs/2105.04026) give a survey. For more background, see [Bach](https://www.di.ens.fr/~fbach/ltfp_book.pdf), [Arora and coauthors](https://www.cs.princeton.edu/courses/archive/fall19/cos597B/lecnotes/bookdraft.pdf), [Hanin](https://hanin.princeton.edu/nn-notes.pdf) and [Jentzen, Kuckuck and von Wurstemberger](https://arxiv.org/abs/2310.20360). For statistical learning theory, see [Shalev-Shwartz and Ben-David](https://doi.org/10.1017/CBO9781107298019) or [Mohri, Rostamizadeh and Talwalkar](https://cs.nyu.edu/~mohri/mlbook/). [Tony Feng's Berkeley Math 270 notes](https://math.berkeley.edu/~fengt/2025F_270_notes.pdf) give a mathematician's introduction to modern deep learning.
+
+| Units | Question | Suggested reading |
+|---|---|---|
+| 1 to 2 | How do we differentiate the loss through a network? | [Higham and Higham on backpropagation and SGD](https://arxiv.org/abs/1801.05894) |
+| 3 to 4 | What is the difference between density and a rate? | [Pinkus on the multilayer perceptron](https://pinkus.net.technion.ac.il/files/2021/02/acta.pdf) and [DeVore, Hanin and Petrova on network approximation](https://arxiv.org/abs/2012.14501) |
+| 5 to 6 | When does depth help? | [Telgarsky](https://arxiv.org/abs/1602.04485) and [Eldan and Shamir](https://arxiv.org/abs/1512.03965) on depth separation, [Yarotsky on ReLU error bounds](https://arxiv.org/abs/1610.01145) and [Poggio and coauthors on dimension](https://arxiv.org/abs/1611.00740) |
+| 7 to 9 | Which assumptions give which convergence rate? | [Garrigos and Gower on gradient methods](https://arxiv.org/abs/2301.11235), [Bubeck on convex optimization](https://arxiv.org/abs/1405.4980), [Bottou, Curtis and Nocedal on SGD](https://arxiv.org/abs/1606.04838), [Su, Boyd and Candès on acceleration](https://arxiv.org/abs/1503.01243) and [Karimi, Nutini and Schmidt on the Polyak-Łojasiewicz condition](https://arxiv.org/abs/1608.04636) |
+| 10 | Does avoiding a saddle point mean escaping it quickly? | Compare [Lee and coauthors on gradient descent](https://arxiv.org/abs/1602.04915) and [first-order methods](https://arxiv.org/abs/1710.07406) with the escape-time results of [Ge and coauthors](https://arxiv.org/abs/1503.02101) and [Jin and coauthors](https://arxiv.org/abs/1703.00887). |
+| 11 to 12 | How can we measure the size of a class of networks? | [Bartlett and Mendelson on Rademacher complexity](https://www.jmlr.org/papers/v3/bartlett02a.html), [Bartlett and coauthors on VC-dimension](https://arxiv.org/abs/1703.02930), [Neyshabur, Tomioka and Srebro on norms](https://arxiv.org/abs/1503.00036), [Bartlett, Foster and Telgarsky on margins](https://arxiv.org/abs/1706.08498) and [Golowich, Rakhlin and Shamir on size-independent bounds](https://arxiv.org/abs/1712.06541) |
+| 13 | Can a generalization bound give a useful number for a trained network? | [Alquier's introduction to PAC-Bayes](https://arxiv.org/abs/2110.11216) and [Dziugaite and Roy's numerical bounds](https://arxiv.org/abs/1703.11008) |
+| 14 | How can a network interpolate and still generalize? | [Zhang and coauthors on random labels](https://arxiv.org/abs/1611.03530), [Belkin and coauthors on double descent](https://arxiv.org/abs/1812.11118), [Nagarajan and Kolter on the limits of uniform convergence](https://arxiv.org/abs/1902.04742), [Bartlett, Montanari and Rakhlin's statistical viewpoint](https://arxiv.org/abs/2103.09177) and [Belkin on interpolation](https://arxiv.org/abs/2105.14368) |
+
+</details>
+
+## Open it offline
+
+1. [Download the field guide as a ZIP file](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip) and unzip it.
+2. Open `index.html` in a browser. Keep `assets`, `css`, `data` and `js` next to it.
+
+The notes, equations, figures, problems and quizzes work offline. Videos and links to outside readings need an internet connection. When you open the guide from disk, video cards open on YouTube. To play them inside the guide, run the following command from the unzipped folder.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
-python3 -m http.server
-```
 
-and open the address it prints, http://localhost:8000. Stop the server with Ctrl+C.
+Open [the local guide](http://127.0.0.1:8000/) and press Ctrl+C in the terminal when you're done.
 
 ## What is inside
 
@@ -50,7 +125,7 @@ and open the address it prints, http://localhost:8000. Stop the server with Ctrl
 | Concept web | 282 definitions, results, methods and ideas, and 467 links that say how one leads to another, as a graph you can explore |
 | At the frontier | at the end of every unit's notes, two or three short notes on how its ideas are used in current research, and three for each lineage of the Generations page: 105 notes, each naming its paper, 93 papers in all |
 | Generations | 8 lineages, from classifiers and optimizers to network architectures and generative models, with 119 methods and 124 arrows: a map of each by generation and branch, what every step kept, changed, gained and cost, and a side-by-side comparison of any two methods |
-| Cheat sheet | the outline on two printed pages, and the Preliminaries and Parts V to IX on one more page each, also as `cheatsheet.pdf` in the zip |
+| Cheat sheet | the outline on two printed pages, and the Preliminaries and Parts V to IX on one more page each, also available as a [PDF](cheatsheet.pdf) |
 | Problems | 71 longer problems with worked solutions |
 | Quiz | 173 multiple-choice questions that check themselves and explain the answer |
 | Library | 403 checked links: 285 books, notes, surveys, papers, courses and one code repository, and 118 videos |
@@ -63,45 +138,45 @@ for Parts V, VI and VII, 4 for Part VIII, 7 for Part IX, 2 for the Generations p
 
 | Part | Unit | Outline item |
 |---|---|---|
-| Preliminaries | P1. Probability for learning | background the outline takes for granted |
-| | P2. Linear models and maximum likelihood | |
-| | P3. Bias, variance and model selection | |
-| | P4. Classical methods | |
-| | P5. Unsupervised learning | |
-| I. Foundations | 1. The learning problem | Introduction to learning with neural networks |
-| | 2. Neural networks | |
-| II. Approximation | 3. Universal approximation | Density |
-| | 4. Rates of approximation | Approximation degree, lower and upper bounds |
-| | 5. Benefits of depth | Benefits of depth |
-| | 6. The curse of dimensionality | The curse of dimensionality |
-| III. Optimization | 7. Gradient descent | Gradient descent, convergence analysis |
-| | 8. Acceleration | Accelerated gradient descent |
-| | 9. Stochastic gradient descent | Stochastic gradient descent |
-| | 10. Saddle points | Avoidance of saddle points |
-| IV. Generalization | 11. Uniform convergence and VC-dimension | Generalization bounds, VC-dimension |
-| | 12. Rademacher complexity | Rademacher complexity |
-| | 13. PAC-Bayes bounds | PAC-Bayes bounds |
-| | 14. Rethinking generalization | Rethinking the generalization of deep neural networks |
-| V. Beyond the outline | 15. Architectures and their symmetries | not in the outline |
-| | 16. Networks as dynamical systems | not in the outline |
-| | 17. Reinforcement learning and optimal control | not in the outline |
-| | 18. Robustness and verification | not in the outline |
-| VI. Further topics | 19. Infinite width and the neural tangent kernel | not in the outline |
-| | 20. The implicit bias of gradient descent | not in the outline |
-| | 21. Initialization and normalization | not in the outline |
-| | 22. Generative models and diffusion | not in the outline |
-| VII. Advanced topics | 23. Mean-field networks and feature learning | not in the outline |
-| | 24. Random matrices, PCA in high dimensions and benign overfitting | not in the outline |
-| | 25. Adaptive optimizers and schedules | not in the outline |
-| | 26. Scaling laws | not in the outline |
-| VIII. Algorithmic approximation | 27. Definable networks and o-minimality | not in the outline |
-| | 28. Circuits and algorithms as networks | not in the outline |
-| | 29. Regularity, adaptivity and complexity | not in the outline |
-| IX. Neural network families | 30. Convolutional networks | not in the outline |
-| | 31. Recurrent networks and state space models | not in the outline |
-| | 32. Transformers | not in the outline |
-| | 33. Graph neural networks | not in the outline |
-| | 34. Neural operators | not in the outline |
+| Preliminaries | [P1. Probability for learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) | background the outline takes for granted |
+| | [P2. Linear models and maximum likelihood](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-linear-learn) | |
+| | [P3. Bias, variance and model selection](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-biasvar-learn) | |
+| | [P4. Classical methods](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-classical-learn) | |
+| | [P5. Unsupervised learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-unsupervised-learn) | |
+| I. Foundations | [1. The learning problem](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn) | Introduction to learning with neural networks |
+| | [2. Neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn) | |
+| II. Approximation | [3. Universal approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn) | Density |
+| | [4. Rates of approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn) | Approximation degree, lower and upper bounds |
+| | [5. Benefits of depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn) | Benefits of depth |
+| | [6. The curse of dimensionality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn) | The curse of dimensionality |
+| III. Optimization | [7. Gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn) | Gradient descent, convergence analysis |
+| | [8. Acceleration](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn) | Accelerated gradient descent |
+| | [9. Stochastic gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn) | Stochastic gradient descent |
+| | [10. Saddle points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn) | Avoidance of saddle points |
+| IV. Generalization | [11. Uniform convergence and VC-dimension](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn) | Generalization bounds, VC-dimension |
+| | [12. Rademacher complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn) | Rademacher complexity |
+| | [13. PAC-Bayes bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn) | PAC-Bayes bounds |
+| | [14. Rethinking generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn) | Rethinking the generalization of deep neural networks |
+| V. Beyond the outline | [15. Architectures and their symmetries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-architectures-learn) | not in the outline |
+| | [16. Networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) | not in the outline |
+| | [17. Reinforcement learning and optimal control](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rl-learn) | not in the outline |
+| | [18. Robustness and verification](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-verify-learn) | not in the outline |
+| VI. Further topics | [19. Infinite width and the neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn) | not in the outline |
+| | [20. The implicit bias of gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn) | not in the outline |
+| | [21. Initialization and normalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-init-learn) | not in the outline |
+| | [22. Generative models and diffusion](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-diffusion-learn) | not in the outline |
+| VII. Advanced topics | [23. Mean-field networks and feature learning](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-meanfield-learn) | not in the outline |
+| | [24. Random matrices, PCA in high dimensions and benign overfitting](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rmt-learn) | not in the outline |
+| | [25. Adaptive optimizers and schedules](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-adaptive-learn) | not in the outline |
+| | [26. Scaling laws](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-scaling-learn) | not in the outline |
+| VIII. Algorithmic approximation | [27. Definable networks and o-minimality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-definable-learn) | not in the outline |
+| | [28. Circuits and algorithms as networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-circuits-learn) | not in the outline |
+| | [29. Regularity, adaptivity and complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-regularity-learn) | not in the outline |
+| IX. Neural network families | [30. Convolutional networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-convnets-learn) | not in the outline |
+| | [31. Recurrent networks and state space models](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sequence-learn) | not in the outline |
+| | [32. Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn) | not in the outline |
+| | [33. Graph neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-graphs-learn) | not in the outline |
+| | [34. Neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn) | not in the outline |
 
 ### Part V: beyond the outline
 
@@ -233,19 +308,19 @@ tested on another. On the Course page, the pacing note says after which earlier 
 
 ### Pages
 
-- **Map**: the route through the outline's units, with progress rings, and the table of contents of all ten parts.
-- **Concept web**: the definitions, results, methods and ideas of the course as a graph (see below).
-- **Generations**: how the main methods grew, one generation after another, in eight lineages (see below).
-- **Figures**: all forty figures in one list.
-- **Review**: five questions drawn at random from the whole guide or from one part.
-- **Library**: every source, filtered by kind, by unit or by a search.
-- **Glossary**: every defined term with its symbol, its defining equation and the section that defines it.
-- **Formulas**: the main statements, with their conditions and why each matters.
-- **Cheat sheet**: the course on eight printed pages (see below).
-- **Tables**: 38 tables that compare results side by side or show how ideas connect, with filters and a search.
-- **Course**: what the university publishes about the course, with the offerings, their meeting times and rooms,
+- **[Map](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#map)**: the route through the outline's units, with progress rings, and the table of contents of all ten parts.
+- **[Concept web](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#web)**: the definitions, results, methods and ideas of the course as a graph (see below).
+- **[Generations](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#generations)**: how the main methods grew, one generation after another, in eight lineages (see below).
+- **[Figures](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#figures)**: all forty figures in one list.
+- **[Review](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#review)**: five questions drawn at random from the whole guide or from one part.
+- **[Library](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#library)**: every source, filtered by kind, by unit or by a search.
+- **[Glossary](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#glossary)**: every defined term with its symbol, its defining equation and the section that defines it.
+- **[Formulas](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#sheet)**: the main statements, with their conditions and why each matters.
+- **[Cheat sheet](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#cheatsheet)**: the course on eight printed pages (see below).
+- **[Tables](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#tables)**: 38 tables that compare results side by side or show how ideas connect, with filters and a search.
+- **[Course](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course)**: what the university publishes about the course, with the offerings, their meeting times and rooms,
   links to the official pages, and why the Preliminaries and Parts V to IX cover what they do.
-- **Progress** (the level badge in the top bar): points, level, badges, a table by unit, and a button to start over.
+- **[Progress](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#progress)** (the level badge in the top bar): points, level, badges, a table by unit, and a button to start over.
 
 The search box in the top bar finds units, sections, glossary terms, tables, sources and the methods of the
 Generations page.
@@ -351,8 +426,7 @@ and the search finds the notes by their words.
 The Cheat sheet page condenses the course into 46 blocks: definitions, theorems and rates in the notation of the
 notes, which tool to use when, numbers to know, common mistakes and proof techniques, each block with links to the
 sections it comes from. **Print or save as PDF** prints the fourteen units of the outline on the two sides of one
-letter or A4 sheet, and the Preliminaries and Parts V to IX on one more page each, in light colors whatever the theme. `cheatsheet.pdf` in the zip is the
-same, ready to print.
+letter or A4 sheet, and the Preliminaries and Parts V to IX on one more page each, in light colors whatever the theme. The [PDF](cheatsheet.pdf) is ready to print.
 
 ### Videos
 
@@ -766,14 +840,12 @@ works from the keyboard: focus a point and use the arrow keys.
 
 ## The materials zip
 
-A separate download, `AMATH446-646_Math-of-Deep-Learning_materials.zip`, goes with this guide. It holds 24 PDFs of
-open books and lecture notes and a script that fetches 49 more open-access papers. Library entries marked
-"in the materials zip" are in it. The guide does not need it.
+The [lecture notes and papers](#lecture-notes-and-papers) are available through the links above. The separate December 18, 2026 materials pack, `AMATH446-646_Math-of-Deep-Learning_materials.zip`, contains 22 PDFs (Ma, Loureiro, Li and the 19 STAT 946 lectures), Hegde's chapter sources and figures, and a script that lists 38 additional readings. The guide runs without the pack. The [field guide ZIP](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip) includes the [cheat sheet](cheatsheet.pdf) and the interactive site.
 
 ## Credits
 
-- KaTeX, copyright Khan Academy and other contributors, MIT license (`assets/katex/LICENSE.txt`).
+- KaTeX, copyright Khan Academy and other contributors, MIT license ([license](assets/katex/LICENSE.txt)).
 - Atkinson Hyperlegible Next, copyright Braille Institute of America, SIL Open Font License 1.1
-  (`assets/fonts/LICENSE.txt`).
+  ([license](assets/fonts/LICENSE.txt)).
 - The books, papers and videos in the library belong to their authors and publishers. The guide links to them and
   copies nothing from them.
