@@ -1,6 +1,6 @@
 # Mathematics of deep learning field guide
 
-**[Open the AMATH deep learning course tutorial](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/)** · [Cheat sheet (PDF)](cheatsheet.pdf) · [Lecture notes and papers](#lecture-notes-and-papers) · [Mathematical reference](#mathematical-reference) · [All 39 units](#units-and-the-course-outline) · [Download the guide](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip)
+**[Open the AMATH deep learning course tutorial](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/)** · [Key Chapters/Highlights](#key-chaptershighlights) · [Cheat sheet (PDF)](cheatsheet.pdf) · [Lecture notes and papers](#lecture-notes-and-papers) · [Mathematical reference](#mathematical-reference) · [All 39 units](#units-and-the-course-outline) · [Download the guide](https://github.com/michellejdong/math-of-deep-learning-field-guide/archive/refs/heads/main.zip)
 
 How well can a neural network approximate a function? Can gradient descent find the weights? If the network fits the training data, what can we say about its error on new data?
 
@@ -13,6 +13,42 @@ How well can a neural network approximate a function? Can gradient descent find 
 This is an independent study guide for AMATH 446/646, *Introduction to the Mathematics of Deep Learning*, at the University of Waterloo. In Winter 2025 and Winter 2026, Waterloo offered the topic as [AMATH 495/900](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#course).
 
 Units 1 to 14 follow the department's [published outline](https://uwaterloo.ca/applied-mathematics/current-undergraduates/undergraduate-course-list). The five [Preliminaries](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-probability-learn) cover the probability and machine learning the outline takes for granted. The last twenty units go beyond it, from [networks as dynamical systems](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dynamics-learn) to [neural operators](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-operators-learn). The notes, figures and problems are the guide's own.
+
+## Key Chapters/Highlights
+
+For a first pass, read [the three errors (1.3)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn@three), [the sawtooth construction (5.2)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn@sawtooth), [the descent lemma (7.1)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn@descent), and [the random-label experiment (14.1)](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn@experiment). Each chapter title below opens the full lesson.
+
+### What are we trying to learn?
+
+- **[1. The learning problem](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-learning-learn)**. Risk is the expected loss on a fresh example. Approximation, optimization, and generalization errors tell us where a predictor can fall short.
+- **[2. Neural networks](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-networks-learn)**. A ReLU network composes piecewise linear maps. Backpropagation runs the chain rule backward to compute the gradient with respect to every weight.
+
+### How big does the network need to be?
+
+- **[3. Universal approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-density-learn)**. One sufficiently wide ReLU layer with a linear output can approximate any continuous function on a compact set. How wide is wide enough?
+- **[4. Rates of approximation](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rates-learn)**. Double the number of equal intervals in a piecewise linear interpolant. The error bound halves for a Lipschitz function and drops to a quarter for a function with bounded second derivative.
+- **[5. Benefits of depth](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-depth-learn)**. Compose the tent map ten times. Ten hidden ReLU layers can do this with 20 hidden units in total. A single hidden layer needs at least 1,023 for an exact match.
+- **[6. The curse of dimensionality](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-dimension-learn)**. For general smooth functions, the cost of a given accuracy can grow exponentially with dimension. Under Barron’s Fourier condition, $`n`$ units give a mean squared error bound of order $`1/n`$. The constant can still depend on dimension.
+
+### When does training work?
+
+- **[7. Gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-gd-learn)**. For an $`L`$-smooth loss, a step of $`1/L`$ decreases the loss by at least $`\|\nabla f(x)\|^2/(2L)`$. What can we conclude when the gradient is small?
+- **[8. Acceleration](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-momentum-learn)**. For smooth convex losses, Nesterov’s method evaluates the gradient at a look-ahead point and improves the loss gap bound from $`O(1/k)`$ to $`O(1/k^2)`$ after $`k`$ steps.
+- **[9. Stochastic gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-sgd-learn)**. A random mini-batch makes each step cheaper. With independent draws, doubling the batch size halves the variance of the gradient estimate.
+- **[10. Saddle points](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-saddles-learn)**. A zero gradient can hide a downhill direction. At a strict saddle, a Hessian eigenvector with a negative eigenvalue gives us such a direction.
+
+### What does a good fit tell us about new data?
+
+- **[11. Uniform convergence and VC-dimension](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-vc-learn)**. What’s the largest set of points the class can label in every possible way? This number helps bound the gap between training error and risk.
+- **[12. Rademacher complexity](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rademacher-learn)**. Keep the inputs and assign random signs. The better the class can fit these signs on average, the higher its empirical Rademacher complexity.
+- **[13. PAC-Bayes bounds](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-pacbayes-learn)**. For a randomized predictor, the bound balances average training loss against the KL divergence from a prior chosen before seeing the sample.
+- **[14. Rethinking generalization](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-rethinking-learn)**. The same network can fit real and shuffled labels perfectly, yet give very different test errors. What does a parameter count miss?
+
+### Three extensions beyond the course outline
+
+- **[19. Infinite width and the neural tangent kernel](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-ntk-learn)**. The neural tangent kernel measures how a gradient step on one example changes the prediction on another. Under the scaling studied here, the kernel becomes nearly constant during training as width grows.
+- **[20. The implicit bias of gradient descent](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-implicit-learn)**. Which exact fit does training find? For least squares, gradient descent from zero with a sufficiently small fixed step selects the solution of minimum Euclidean norm.
+- **[32. Transformers](https://michellejdong.github.io/AMATH-deep-learning-course-tutorial/#u-transformers-learn)**. Attention averages values using weights computed from queries and keys. Positional information lets the model distinguish different orders of the same tokens.
 
 ## Try one unit
 
